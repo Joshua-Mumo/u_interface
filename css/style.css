@@ -1,0 +1,93 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ================= BODY (CENTER FORMS) ================= */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ffffff; /* white background */
+    font-family: Arial, sans-serif;
+}
+
+/* ================= FORM CONTAINER ================= */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    width: 350px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ================= HEADINGS ================= */
+h2 {
+    margin-bottom: 20px;
+    color: #2a5298;
+}
+
+/* ================= INPUT FIELDS ================= */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+input:focus {
+    border-color: #2a5298;
+    box-shadow: 0 0 5px rgba(42, 82, 152, 0.5);
+}
+
+/* ================= BUTTONS ================= */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #2a5298;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    background: #1e3c72;
+}
+
+/* ================= LINKS ================= */
+a {
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* ================= DASHBOARD ================= */
+.dashboard {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* vertical center */
+    align-items: center;      /* horizontal center */
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Dashboard button */
+.logout-btn {
+    margin-top: 20px;
+    width: 200px;
+}
